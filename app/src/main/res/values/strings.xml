@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">GitHubSearch</string>
+    <string name="nome_usuario">Nome do usuário</string>
+    <string name="confirmar">Confirmar</string>
+    <string name="redefinir">Redefinir usuário</string>
+    <string name="instrucao">Informe um usuário do GitHub para buscar seus repositórios públicos.</string>
+    <string name="usuario_invalido">Informe um nome de usuário válido do GitHub.</string>
+    <string name="carregando">Buscando repositórios...</string>
+    <string name="usuario_nao_encontrado">Usuário não encontrado.</string>
+    <string name="limite_api">Acesso limitado pela API do GitHub. Tente novamente mais tarde.</string>
+    <string name="erro_busca">Não foi possível buscar os repositórios.</string>
+    <string name="erro_conexao">Falha de conexão. Verifique a internet e tente novamente.</string>
+    <string name="sem_repositorios">Nenhum repositório público encontrado.</string>
+    <string name="compartilhar">Compartilhar repositório</string>
+    <string name="sem_navegador">Nenhum navegador disponível.</string>
+    <plurals name="total_repositorios">
+        <item quantity="one">%d repositório público</item>
+        <item quantity="other">%d repositórios públicos</item>
+    </plurals>
+</resources>
